@@ -90,7 +90,8 @@ function Hero() {
 
                   <div className="core-logo">
                     <span className="core-d">D</span>
-                    <span className="core-o">O</span>
+                    <span className="core-e">O</span>
+                    <span className="core-v">v</span>
                   </div>
                 </div>
               </div>
