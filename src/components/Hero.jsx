@@ -1,14 +1,9 @@
+
 import "./Hero.css";
 
 function Hero() {
   return (
     <section className="hero-section" id="home">
-<<<<<<< HEAD
-      <div className="hero-content">
-        <h1 className="msg1">Work that turns</h1>
-        <h1><span className="blueText">ideas</span> into reality.</h1>
-        <p>A collection of real-world projects I've built, showcasing my skills and experience.</p>
-=======
       <div className="hero-grid"></div>
 
       <div className="hero-glow hero-glow-one"></div>
@@ -16,9 +11,11 @@ function Hero() {
 
       <div className="container hero-container">
         <div className="row align-items-center">
+
           {/* LEFT SIDE */}
           <div className="col-lg-6">
             <div className="hero-content">
+
               <div className="hero-eyebrow">
                 <span className="eyebrow-line"></span>
                 BUILD <span>•</span> LAUNCH <span>•</span> GROW
@@ -45,7 +42,6 @@ function Hero() {
                       width="16"
                       height="16"
                       fill="currentColor"
-                      className="bi bi-arrow-up-right"
                       viewBox="0 0 16 16"
                     >
                       <path
@@ -71,12 +67,14 @@ function Hero() {
                   <span>Git</span>
                 </div>
               </div>
+
             </div>
           </div>
 
           {/* RIGHT SIDE */}
           <div className="col-lg-6">
             <div className="hero-visual">
+
               {/* Orbital rings */}
               <div className="orbit orbit-large"></div>
               <div className="orbit orbit-medium"></div>
@@ -122,21 +120,22 @@ function Hero() {
                 </div>
               </div>
 
-              {/* Small side card */}
+              {/* Side cards */}
               <div className="mini-card mini-card-left">
                 <span>01</span>
                 <div></div>
                 <strong>UI/UX</strong>
               </div>
 
-              {/* Small side card */}
               <div className="mini-card mini-card-right">
                 <span>02</span>
                 <div></div>
                 <strong>WEB</strong>
               </div>
+
             </div>
           </div>
+
         </div>
       </div>
 
@@ -144,11 +143,10 @@ function Hero() {
       <div className="hero-scroll">
         <span>SCROLL TO EXPLORE</span>
         <div className="scroll-line"></div>
->>>>>>> a7245ee5bbbd119e037f2d6fa9b598525471c7a7
       </div>
+
     </section>
   );
-
 }
 
 export default Hero;
